@@ -1,0 +1,46 @@
+{
+    "bins": [
+        {
+            "id": 1,
+            "location": "Hospital",
+            "fillLevel": 95,
+            "xCoordinate": 2,
+            "yCoordinate": 3
+        },
+        {
+            "id": 2,
+            "location": "Market",
+            "fillLevel": 85,
+            "xCoordinate": 4,
+            "yCoordinate": 5
+        },
+        {
+            "id": 3,
+            "location": "School",
+            "fillLevel": 65,
+            "xCoordinate": 6,
+            "yCoordinate": 2
+        },
+        {
+            "id": 4,
+            "location": "Bus Stand",
+            "fillLevel": 30,
+            "xCoordinate": 3,
+            "yCoordinate": 7
+        },
+        {
+            "id": 5,
+            "location": "Park",
+            "fillLevel": 80,
+            "xCoordinate": 8,
+            "yCoordinate": 4
+        }
+    ],
+    "vehicle": {
+        "id": 1,
+        "capacity": 250,
+        "currentLoad": 0,
+        "xCoordinate": 0,
+        "yCoordinate": 0
+    }
+}
